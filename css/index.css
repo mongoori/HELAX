@@ -1,0 +1,791 @@
+@charset "utf-8";
+
+
+
+
+/* ############ mobile(start) ############ */
+@media screen and (max-width: 767px) {
+/* ---------------------------------------*/
+
+	section { overflow: hidden; }
+
+	section.intro { position: fixed; top: 0; left: 0; z-index: 10000; width: 100%; height: 100vh; opacity: 1; }
+	section.intro > video { width: 100%; height: 100vh; object-fit: cover; }
+	section.intro p { position: fixed; color: #fff; text-align: center; z-index: 10001; transform: translate(-50%, -50%); }
+	section.intro p.title { top: 30%; left: 50%; font-size: 1.5em; line-height: 1.5em; font-family: 'GowunBatang-Regular'; }
+	section.intro p.desc { top: 60%; left: 50%; font-size: 1em; }
+	section.intro p.scroll { position: fixed; bottom: 0%; left: 50%; width: 100px; height: 100px; border-radius: 10000px; border: 1px dashed #fff; transform: translate(-50%, 30%) rotate(0deg); animation-name: _scroll_ani; animation-duration: 5s; animation-timing-function: linear; animation-iteration-count: infinite;  }
+	@keyframes _scroll_ani {
+		0% {
+			 transform: translate(-50%, 30%) rotate(0deg);
+		}
+		100% {
+			 transform: translate(-50%, 30%) rotate(360deg);
+		}
+	}
+	section.intro p.scroll_txt { position: absolute; bottom: 10px; left: 50%; opacity: 0; transform: translateX(-50%); animation-name: _scroll_txt_ani; animation-duration: 2s; animation-timing-function: linear; animation-iteration-count: infinite; }
+	@keyframes _scroll_txt_ani {
+		0% {
+			 opacity: 0;
+		}
+		20% {
+			 opacity: 1;
+		}
+		80% {
+			 opacity: 1;
+		}
+		100% {
+			 opacity: 0;
+		}
+	}
+	section.intro p.scroll::before { content: ""; display: inline-block; position: absolute; left: 50%; top: 50%; width: 100px; height: 100px; border-radius: 10000px; border: 1px dashed #fff; transform: translate(-50%, -50%); animation-name: _before_ani; animation-duration: 2s; animation-iteration-count: infinite; }
+	@keyframes _before_ani {
+		0% {
+			width: 100px;
+			height: 100px;
+			opacity: 0;
+		}
+		50% {
+			width: 200px;
+			height: 200px;
+			opacity: 1;
+		}
+		100% {
+			width: 200px;
+			height: 200px;
+			opacity: 1;
+		}
+	}
+	section.intro p.scroll::after { content: ""; display: inline-block; position: absolute; left: 50%; top: 50%; width: 200px; height: 200px; border-radius: 10000px; border: 1px dashed #fff; transform: translate(-50%, -50%); animation-name: _after_ani; animation-duration: 2s; animation-iteration-count: infinite; }
+	@keyframes _after_ani {
+		0% {
+			width: 200px;
+			height: 200px;
+			opacity: 0;
+		}
+		10% {
+			width: 200px;
+			height: 200px;
+			opacity: 0;
+		}
+		100% {
+			width: 300px;
+			height: 300px;
+			opacity: 1;
+		}
+	}
+	
+
+
+	section.visual { position: relative; top: 0; left: 0; width: 100vw; z-index: -10; background: url("../images/img_index_visual&about_bg_D.jpg") no-repeat center center; background-size: cover; }	
+
+	section.visual div.title { display: block; width: 100%; height: 100vh; }
+	section.visual div.title > p.title { position: absolute; left: 50%; top: 15%; color: #fff; font-size: 3em; transform: translate(-50%, -50%); }
+
+
+	/****************		visual end		**********************************************************************/
+
+
+	section.about { padding: 6.25vw; }
+	section.about div.later { display: block; height: 1250px; }
+	section.about div.later > img { position: relative; left: 0; top: -89%; width: 100%; height: 100%; z-index: -1; }
+
+	section.about div.later > a.helax_03 { position: absolute; left: 50%; margin-top: 50px; }
+
+	section.about div.later > p.dear { margin-left: 20px; margin-top: 50px; font-size: 1.25em; text-align: left; }
+	section.about div.later > p.brand { font-size: 0.875em; text-align: center; padding: 0 10px; }
+	section.about div.later > p.brand_01 { margin-top: 50px; }
+	section.about div.later > p.brand_02 { margin-top: 30px; margin-bottom: 50px; }
+	section.about div.later > p.helax { margin-top: 50px; margin-right: 20px; font-size: 1.25em; text-align: right; }
+	section.about div.later > a.helax_03 { position: absolute; left: 20%; }
+	
+	section.about div.later > div.desc { margin: 30px; }
+	section.about div.later > div.desc > a { overflow: hidden; float: left; display: inline-block; width: 40%; border-radius: 10000px; }
+	section.about div.later > div.desc > a > img { display: inline-block; width: 100%; height: 100%; transition: transform 0.6s }
+	section.about div.later > div.desc > a:hover > img { transform: scale(1.15); }
+	section.about div.later > div.desc > p { font-size: 0.875em; line-height: 1.5em; text-align: right;  }
+
+	section.about div.later > div.desc > p.desc_02 { margin-top: 30px; }
+
+	section.about div.later > div.service { margin: 50px 30px 30px 30px;  }
+	section.about div.later > div.service > a { overflow: hidden; float: right; display: inline-block; width: 40%; border-radius: 10000px; }
+	section.about div.later > div.service > a > img { display: inline-block; width: 100%; height: 100%; transition: transform 0.6s }
+	section.about div.later > div.service > a:hover > img { transform: scale(1.15); }
+	section.about div.later > div.service > p { font-size: 0.875em; line-height: 1.5em; text-align: left; }
+
+	section.about div.later > div.service > p.service_02 { margin-top: 30px; }
+
+
+	/****************		about end		**********************************************************************/
+
+	section.room { position: relative; width: 100%; height: 100vh; }
+	section.room h2 { padding: 50px 0; z-index: 50; }
+	
+	section.room div.page { position: absolute; left: 2.5%; bottom: 20px; margin: 0 auto; z-index: 50; }
+
+	section.room div.page > button { float: left; display: block;  width: 75px; height: 75px; z-index: 10; border-radius: 1000px; font-family: "NotoSerif-Regular"; font-size: 0.875em; text-align: center; }
+
+	section.room div.page > button.stan { color: #fff; background: #6c1d23; }
+	section.room div.page > button.stan:hover { color: #6c1d23; background: #fff; font-family: 'NotoSerif-Bold';  }
+	section.room div.page > button.stan::before { content: "여유로운 공간과 예술적 인테리어가 어우러진 프리미엄 스탠다드 객실입니다."; display: block; position: absolute; left: 40px; top: -125px; width: 250px; height: 35px; padding: 35px; color: #6c1d23; border-radius: 10px; background: rgba(255, 255, 255, 0.7); font-size: 0.8em; text-align: center; vertical-align: middle; line-height: 1.5em; opacity: 0; transition: opacity 1s; }
+	section.room div.page > button.stan:hover::before { opacity: 1; }
+	
+
+	section.room div.page > button.twin { color: #fff; background: #a36209; }
+	section.room div.page > button.twin:hover { color: #a36209; background: #fff; font-family: 'NotoSerif-Bold';  }
+	section.room div.page > button.twin::before { content: "일반 객실보다 더욱 넓고 쾌적한 공간을 제공하는 트윈 객실입니다."; display: block; position: absolute; left: 40px; top: -125px; width: 250px; height: 35px; padding: 35px; color: #a36209; border-radius: 10px; background: rgba(255, 255, 255, 0.7); font-size: 0.8em; text-align: center; vertical-align: middle; line-height: 1.5em; opacity: 0; transition: opacity 1s; }
+	section.room div.page > button.twin:hover::before { opacity: 1; }
+
+	section.room div.page > button.delux { color: #fff; background: #1f372b; }
+	section.room div.page > button.delux:hover { color: #1f372b; background: #fff; font-family: 'NotoSerif-Bold';  }
+	section.room div.page > button.delux::before { content: "객실에서 바라보는 포레스트뷰는 최상의 휴식을 제공합니다."; display: block; position: absolute; left: 40px; top: -125px; width: 250px; height: 35px; padding: 35px; color: #1f372b; border-radius: 10px; background: rgba(255, 255, 255, 0.7); font-size: 0.8em; text-align: center; vertical-align: middle; line-height: 1.5em; opacity: 0; transition: opacity 1s; }
+	section.room div.page > button.delux:hover::before { opacity: 1; }
+
+	section.room div.page > button.suites { color: #fff; background: #4f524b; }
+	section.room div.page > button.suites:hover { color: #4f524b; background: #fff; font-family: 'NotoSerif-Bold';  }
+	section.room div.page > button.suites::before { content: "넓고 여유로운 공간에서 고품격 휴식을 만끽할 수 있는 고급형 객실입니다."; display: block; position: absolute; left: 40px; top: -125px; width: 250px; height: 35px; padding: 35px; color: #4f524b; border-radius: 10px; background: rgba(255, 255, 255, 0.7); font-size: 0.8em; text-align: center; vertical-align: middle; line-height: 1.5em; opacity: 0; transition: opacity 1s; }
+	section.room div.page > button.suites:hover::before { opacity: 1; }
+
+
+	section.room div.rooms_wrap { display: none; position: absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: -50; }
+
+
+	section.room div.rooms_wrap:nth-of-type(1) { background: url("../images/img_room_bg_04.png") no-repeat center center; background-size: cover; }
+	section.room div.rooms_wrap:nth-of-type(2) { background: url("../images/img_room_bg_03.png") no-repeat center center; background-size: cover; }
+	section.room div.rooms_wrap:nth-of-type(3) { background: url("../images/img_room_bg_02.png") no-repeat center center; background-size: cover; }
+	section.room div.rooms_wrap:nth-of-type(4) { background: url("../images/img_room_bg_01.png") no-repeat center center; background-size: cover; }
+
+	section.room div.rooms_wrap > a { overflow: hidden; box-shadow: 0 0 5px rgba(0, 0, 0, 0.3); }
+
+	section.room div.rooms_wrap > a:nth-child(1) { display: block; position: absolute; left: 2.5vw; bottom: 35vh; z-index: 1; width: 39vw; }
+	section.room div.rooms_wrap > a:nth-child(2) { display: block; position: absolute; top: 25vh; right: 0; z-index: 2; width: 52vw; }
+	section.room div.rooms_wrap > a:nth-child(3) { display: block; position: absolute; top: 20vh; left: 0; z-index: 1; width: 42vw; }
+	section.room div.rooms_wrap > a:nth-child(4) { display: block; position: absolute; bottom: 22vh; right: 5vw; z-index: 1; width: 39vw; }
+
+	section.room div.rooms_wrap > a > img { display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1); transition: transform 0.4s; }
+	section.room div.rooms_wrap > a:hover > img { transform: scale(1.06); }
+
+
+	/****************		room end		**********************************************************************/
+
+	
+	section.facilities { overflow: hidden; position: relative; width: 100%; height: 100vh; }
+	section.facilities::after { content: ""; position: absolute; left: 0; bottom: 0; display: block; width: 100%; height: 50%; z-index: -10; background: rgba(199, 178, 153, 0.3); }
+	section.facilities::before { content: ""; position: absolute; left: 25%; top: 20%; display: block; width: 50%; height: 1px; background: rgba(199, 178, 153, 0.9); }
+
+	section.facilities h2 { padding: 50px 0; }
+
+	section.facilities div.view_mask { overflow: hidden; position: relative; left: 0; top: 0; width: 100%; }
+	section.facilities div.view_mask > ul { width: 400%; }
+	
+	section.facilities div.view_mask > ul > li { float: left; width: 25%; padding: 0 10px; }
+	
+	section.facilities div.view_mask > ul > li > a { overflow: hidden; display: block; position: relative; width: 100%;  border-radius: 10px; }
+	section.facilities div.view_mask > ul > li > a > img { display: block; width: 100%; height: auto; transform: scale(1); transition: transform 0.6s; }
+	section.facilities div.view_mask > ul > li:hover > a > img { transform: scale(1.06); }
+	section.facilities div.view_mask > ul > li > a > span { display: block; position: absolute; left: 50%; top: 50%; z-index: 10; color: #fff; font-size: 1em; text-align: center; white-space: nowrap; transform: translate(-50%, -50%); opacity: 0;  transition: opacity 1s; }
+	section.facilities div.view_mask > ul > li:hover > a > span { opacity: 1; }
+	
+	section.facilities div.view_mask > ul > li > a::before { content: "";  position: absolute; left: 0; top: 0; display: block; width: 100%; height: 100%; color: #fff; background: rgba(0, 0, 0, 0.5); z-index: 10; transform: translateY(-100%); transition: transform 0.3s; }
+	section.facilities div.view_mask > ul > li:hover > a::before { transform: translateY(0); }
+	section.facilities div.view_mask > ul > li > p { color: #754c24; text-align: center; }
+	section.facilities div.view_mask > ul > li > p.title { font-size: 1em; margin: 20px 0; }
+	section.facilities div.view_mask > ul > li > p.desc {font-size: 0.8em; line-height: 1.5em; }
+
+
+	/****************		facilities end		**********************************************************************/
+	
+	
+	section.dining { position: relative; width: 100%; height: 100vh; }
+	section.dining::before { content: ""; position: absolute; left: 25%; top: 20%; display: block; width: 50%; height: 1px; background: rgba(199, 178, 153, 0.9); }
+
+	section.dining h2 { padding: 50px 0 30px 0; }
+	section.dining p.desc { color: #754c24; font-size: 0.6875em; text-align: center; }
+
+	section.dining div.view_mask { overflow: hidden; width: 100%; margin: 0 auto;  }
+	section.dining div.view_mask > ul { width: 300%; }
+	section.dining div.view_mask > ul > li {  float: left; width: 33.3333333%; padding: 30px 0; }
+	section.dining div.view_mask > ul > li > a { overflow: hidden; display: block; width: 100%; border-radius: 30px; }
+	section.dining div.view_mask > ul > li > a > img { display: block; width: 100%; }
+
+	section.dining div.pagination { display: block; width: 100%; text-align: center; margin: 25px auto; }
+	section.dining div.pagination > button { display: inline-block; margin: 0 20px; vertical-align: middle; }
+	section.dining div.pagination > button[class ~= "prev"] { width: 36px; height: 36px; background: url("../images/ico_prev_02.png") no-repeat center center; background-size: cover; }
+	section.dining div.pagination > button[class ~= "next"] { width: 36px; height: 36px; background: url("../images/ico_next_02.png") no-repeat center center; background-size: cover; }
+
+
+	/****************		dining end		**********************************************************************/
+
+
+	div.fixed { display: block; background: url("../images/img_index_facilities_05_D.jpg") no-repeat center; background-attachment: fixed; background-size: cover; }
+	div.fixed > span { display: block; width: 100%; height: 600px; text-indent: -999999999px;  }
+
+
+	/****************		img end			**********************************************************************/
+
+
+	section.event { position: relative; width: 100%; }
+	section.event::before { content: ""; position: absolute; left: 25%; top: 17%; display: block; width: 50%; height: 1px; background: rgba(199, 178, 153, 0.9); }
+
+	section.event h2 { padding: 50px 0; }
+
+	section.event ul { margin: 0 auto; width: 200%; }
+	section.event ul > li { float: left; width: 50%; padding: 0 10px; text-align: center; }
+
+	section.event ul.service { display: none; }
+
+	section.event ul > li > a { position: relative; display: block; width: 100%; height: 100%; }
+	section.event ul > li > a > img { display: block; width: 100%; }
+	section.event ul > li > a > p.title { color: #754c24; }
+	section.event ul > li > a > p.desc { font-size: 0.875em; color: #754c24; padding: 20px 0;  }
+
+	section.event ul > li > a > div.info { display: none; }
+
+	section.event ul > li.oneday { padding: 5vh 0; }
+	section.event ul > li.service { padding: 5vh 0; }
+
+/* ---------------------------------------*/
+}
+/* ############ mobile(end) ############ */
+
+/*  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!					!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!		Helax		!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!					!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+
+/* ############ tablet(start) ############ */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+/* ---------------------------------------*/
+
+	section.intro { position: fixed; top: 0; left: 0; z-index: 10000; width: 100%; height: 100vh; opacity: 1; }
+	section.intro > video { width: 100%; height: 100vh; object-fit: cover; }
+	section.intro p { position: fixed; color: #fff; text-align: center; z-index: 10001; transform: translate(-50%, -50%); }
+	section.intro p.title { top: 40%; left: 50%; font-size: 5em; line-height: 1em; font-family: 'GowunBatang-Regular'; }
+	section.intro p.desc { top: 70%; left: 50%; font-size: 1.5em; }
+	section.intro p.scroll { position: fixed; bottom: 0%; left: 50%; width: 100px; height: 100px; border-radius: 10000px; border: 1px dashed #fff; transform: translate(-50%, 30%) rotate(0deg); animation-name: _scroll_ani; animation-duration: 5s; animation-timing-function: linear; animation-iteration-count: infinite;  }
+	@keyframes _scroll_ani {
+		0% {
+			 transform: translate(-50%, 30%) rotate(0deg);
+		}
+		100% {
+			 transform: translate(-50%, 30%) rotate(360deg);
+		}
+	}
+	section.intro p.scroll_txt { position: absolute; bottom: 10px; left: 50%; opacity: 0; transform: translateX(-50%); animation-name: _scroll_txt_ani; animation-duration: 2s; animation-timing-function: linear; animation-iteration-count: infinite; }
+	@keyframes _scroll_txt_ani {
+		0% {
+			 opacity: 0;
+		}
+		20% {
+			 opacity: 1;
+		}
+		80% {
+			 opacity: 1;
+		}
+		100% {
+			 opacity: 0;
+		}
+	}
+	section.intro p.scroll::before { content: ""; display: inline-block; position: absolute; left: 50%; top: 50%; width: 100px; height: 100px; border-radius: 10000px; border: 1px dashed #fff; transform: translate(-50%, -50%); animation-name: _before_ani; animation-duration: 2s; animation-iteration-count: infinite; }
+	@keyframes _before_ani {
+		0% {
+			width: 100px;
+			height: 100px;
+			opacity: 0;
+		}
+		50% {
+			width: 200px;
+			height: 200px;
+			opacity: 1;
+		}
+		100% {
+			width: 200px;
+			height: 200px;
+			opacity: 1;
+		}
+	}
+	section.intro p.scroll::after { content: ""; display: inline-block; position: absolute; left: 50%; top: 50%; width: 200px; height: 200px; border-radius: 10000px; border: 1px dashed #fff; transform: translate(-50%, -50%); animation-name: _after_ani; animation-duration: 2s; animation-iteration-count: infinite; }
+	@keyframes _after_ani {
+		0% {
+			width: 200px;
+			height: 200px;
+			opacity: 0;
+		}
+		10% {
+			width: 200px;
+			height: 200px;
+			opacity: 0;
+		}
+		100% {
+			width: 300px;
+			height: 300px;
+			opacity: 1;
+		}
+	}
+	
+
+
+	section.visual { position: relative; top: 0; left: 0; z-index: -10; background: url("../images/img_index_visual&about_bg_D.jpg") no-repeat center center; background-size: cover; }	
+
+	section.visual div.title { display: block; width: 100%; height: 100vh; }
+	section.visual div.title > p.title { position: absolute; left: 50%; top: 20%; color: #fff; font-size: 6em; transform: translate(-50%, -50%); }
+
+
+	/****************		visual end		**********************************************************************/
+
+
+	section.about { padding: 10.41vw; }
+	section.about div.later { display: block; height: 1250px; }
+	section.about div.later > img { position: relative; left: 0; top: -90%; width: 100%; height: 100%; z-index: -1; }
+
+	section.about div.later > a.helax_03 { position: absolute; left: 50%; margin-top: 50px; }
+
+	section.about div.later > p.dear { margin-left: 20px; font-size: 1.25em; text-align: left; }
+	section.about div.later > p.brand { text-align: center; }
+	section.about div.later > p.brand_01 { margin-top: 50px; }
+	section.about div.later > p.brand_02 { margin-top: 30px; margin-bottom: 50px; }
+	section.about div.later > p.helax { margin-top: 50px; margin-right: 20px; font-size: 1.25em; text-align: right; }
+	section.about div.later > a.helax_03 { position: absolute; left: 35%; }
+	
+	section.about div.later > div.desc { margin: 30px; }
+	section.about div.later > div.desc > a { overflow: hidden; float: left; display: inline-block; width: 40%; border-radius: 10000px; }
+	section.about div.later > div.desc > a > img { display: inline-block; width: 100%; height: 100%; transition: transform 0.6s }
+	section.about div.later > div.desc > a:hover > img { transform: scale(1.15); }
+	section.about div.later > div.desc > p { font-size: 0.875em; line-height: 2.5em; text-align: right;  }
+
+	section.about div.later > div.desc > p.desc_02 { margin-top: 30px; }
+
+	section.about div.later > div.service { margin: 50px 30px 30px 30px;  }
+	section.about div.later > div.service > a { overflow: hidden; float: right; display: inline-block; width: 40%; border-radius: 10000px; }
+	section.about div.later > div.service > a > img { display: inline-block; width: 100%; height: 100%; transition: transform 0.6s }
+	section.about div.later > div.service > a:hover > img { transform: scale(1.15); }
+	section.about div.later > div.service > p { font-size: 0.875em; line-height: 2.5em; text-align: left; }
+
+	section.about div.later > div.service > p.service_02 { margin-top: 30px; }
+
+
+	/****************		about end		**********************************************************************/
+
+	section.room { position: relative; width: 100%; height: 100vh; }
+	section.room h2 { padding: 100px 0; z-index: 100; }
+	
+	section.room div.page { position: absolute; left: 2.5%; bottom: 20px; margin: 0 auto; z-index: 50; }
+
+	section.room div.page > button { float: left; display: block;  width: 100px; height: 100px; z-index: 10; border-radius: 1000px; font-family: "NotoSerif-Regular"; font-size: 1em; text-align: center; }
+
+	section.room div.page > button.stan { color: #fff; background: #6c1d23; }
+	section.room div.page > button.stan:hover { color: #6c1d23; background: #fff; font-family: 'NotoSerif-Bold';  }
+	section.room div.page > button.stan::before { content: "여유로운 공간과 예술적 인테리어가 어우러진 프리미엄 스탠다드 객실입니다."; display: block; position: absolute; left: 40px; top: -125px; width: 250px; height: 35px; padding: 35px; color: #6c1d23; border-radius: 10px; background: rgba(255, 255, 255, 0.7); font-size: 0.8em; text-align: center; vertical-align: middle; line-height: 1.5em; opacity: 0; transition: opacity 1s; }
+	section.room div.page > button.stan:hover::before { opacity: 1; }
+	
+
+	section.room div.page > button.twin { color: #fff; background: #a36209; }
+	section.room div.page > button.twin:hover { color: #a36209; background: #fff; font-family: 'NotoSerif-Bold';  }
+	section.room div.page > button.twin::before { content: "일반 객실보다 더욱 넓고 쾌적한 공간을 제공하는 트윈 객실입니다."; display: block; position: absolute; left: 40px; top: -125px; width: 250px; height: 35px; padding: 35px; color: #a36209; border-radius: 10px; background: rgba(255, 255, 255, 0.7); font-size: 0.8em; text-align: center; vertical-align: middle; line-height: 1.5em; opacity: 0; transition: opacity 1s; }
+	section.room div.page > button.twin:hover::before { opacity: 1; }
+
+	section.room div.page > button.delux { color: #fff; background: #1f372b; }
+	section.room div.page > button.delux:hover { color: #1f372b; background: #fff; font-family: 'NotoSerif-Bold';  }
+	section.room div.page > button.delux::before { content: "객실에서 바라보는 포레스트뷰는 최상의 휴식을 제공합니다."; display: block; position: absolute; left: 40px; top: -125px; width: 250px; height: 35px; padding: 35px; color: #1f372b; border-radius: 10px; background: rgba(255, 255, 255, 0.7); font-size: 0.8em; text-align: center; vertical-align: middle; line-height: 1.5em; opacity: 0; transition: opacity 1s; }
+	section.room div.page > button.delux:hover::before { opacity: 1; }
+
+	section.room div.page > button.suites { color: #fff; background: #4f524b; }
+	section.room div.page > button.suites:hover { color: #4f524b; background: #fff; font-family: 'NotoSerif-Bold';  }
+	section.room div.page > button.suites::before { content: "넓고 여유로운 공간에서 고품격 휴식을 만끽할 수 있는 고급형 객실입니다."; display: block; position: absolute; left: 40px; top: -125px; width: 250px; height: 35px; padding: 35px; color: #4f524b; border-radius: 10px; background: rgba(255, 255, 255, 0.7); font-size: 0.8em; text-align: center; vertical-align: middle; line-height: 1.5em; opacity: 0; transition: opacity 1s; }
+	section.room div.page > button.suites:hover::before { opacity: 1; }
+
+
+	section.room div.rooms_wrap { display: none; position: absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: -10; }
+
+
+	section.room div.rooms_wrap:nth-of-type(1) { background: url("../images/img_room_bg_04.png") no-repeat center center; background-size: cover; }
+	section.room div.rooms_wrap:nth-of-type(2) { background: url("../images/img_room_bg_03.png") no-repeat center center; background-size: cover; }
+	section.room div.rooms_wrap:nth-of-type(3) { background: url("../images/img_room_bg_02.png") no-repeat center center; background-size: cover; }
+	section.room div.rooms_wrap:nth-of-type(4) { background: url("../images/img_room_bg_01.png") no-repeat center center; background-size: cover; }
+
+	section.room div.rooms_wrap > a { overflow: hidden; box-shadow: 0 0 5px rgba(0, 0, 0, 0.3); }
+
+	section.room div.rooms_wrap > a:nth-child(1) { display: block; position: absolute; left: 5vw; bottom: 25vh; z-index: 1; width: 39vw; }
+	section.room div.rooms_wrap > a:nth-child(2) { display: block; position: absolute; top: 25vh; right: 0; z-index: 2; width: 52vw; }
+	section.room div.rooms_wrap > a:nth-child(3) { display: block; position: absolute; top: 20vh; left: 0; z-index: 1; width: 42vw; }
+	section.room div.rooms_wrap > a:nth-child(4) { display: block; position: absolute; bottom: 10vh; right: 5vw; z-index: 1; width: 39vw; }
+
+	section.room div.rooms_wrap > a > img { display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1); transition: transform 0.4s; }
+	section.room div.rooms_wrap > a:hover > img { transform: scale(1.06); }
+
+
+	/****************		room end		**********************************************************************/
+
+	
+	section.facilities { overflow: hidden; position: relative; width: 100%; height: 100vh; }
+	section.facilities::after { content: ""; position: absolute; left: 0; bottom: 0; display: block; width: 100%; height: 50%; z-index: -10; background: rgba(199, 178, 153, 0.3); }
+	section.facilities::before { content: ""; position: absolute; left: 25%; top: 25%; display: block; width: 50%; height: 1px; background: rgba(199, 178, 153, 0.9); }
+
+	section.facilities h2 { padding: 100px 0; }
+
+	section.facilities div.view_mask { overflow: hidden; position: relative; left: calc(19vw - 10px); top: 50px; width: 100%; }
+	section.facilities div.view_mask > ul { width: 400%; }
+	
+	section.facilities div.view_mask > ul > li { float: left; width: 20%; padding: 0 10px; }
+	
+	section.facilities div.view_mask > ul > li > a { overflow: hidden; display: block; position: relative; width: 100%; height: 100%; border-radius: 10px; }
+	section.facilities div.view_mask > ul > li > a > img { display: block; width: 100%; height: auto; transform: scale(1); transition: transform 0.6s; }
+	section.facilities div.view_mask > ul > li:hover > a > img { transform: scale(1.06); }
+	section.facilities div.view_mask > ul > li > a > span { display: block; position: absolute; left: 50%; top: 50%; z-index: 10; color: #fff; font-size: 1.25em; text-align: center; white-space: nowrap; transform: translate(-50%, -50%); opacity: 0;  transition: opacity 1s; }
+	section.facilities div.view_mask > ul > li:hover > a > span { opacity: 1; }
+	
+	section.facilities div.view_mask > ul > li > a::before { content: "";  position: absolute; left: 0; top: 0; display: block; width: 100%; height: 100%; color: #fff; background: rgba(0, 0, 0, 0.5); z-index: 10; transform: translateY(-100%); transition: transform 0.3s; }
+	section.facilities div.view_mask > ul > li:hover > a::before { transform: translateY(0); }
+	section.facilities div.view_mask > ul > li > p { color: #754c24; text-align: center; }
+	section.facilities div.view_mask > ul > li > p.title { font-size: 1.25em; margin: 25px 0; }
+	section.facilities div.view_mask > ul > li > p.desc { line-height: 1.5em; padding: 0 6%; }
+
+
+	/****************		facilities end		**********************************************************************/
+	
+	
+	section.dining { position: relative; width: 100%; height: 100vh; }
+	section.dining::before { content: ""; position: absolute; left: 25%; top: 25%; display: block; width: 50%; height: 1px; background: rgba(199, 178, 153, 0.9); }
+
+	section.dining h2 { padding: 100px 0 30px 0; }
+	section.dining p.desc { color: #754c24; text-align: center; }
+
+	section.dining div.view_mask { overflow: hidden; width: 100%; margin: 50px auto; }
+	section.dining div.view_mask > ul { width: 300%; }
+	section.dining div.view_mask > ul > li {  float: left; width: 33.333333%; padding: 30px 0; }
+	section.dining div.view_mask > ul > li > a { overflow: hidden; display: block; width: 100%; border-radius: 30px; }
+	section.dining div.view_mask > ul > li > a > img { display: block; width: 100%; }
+
+	section.dining div.pagination { display: block; width: 100%; text-align: center; margin: 25px auto; }
+	section.dining div.pagination > button { display: inline-block; margin: 0 20px; vertical-align: middle; }
+	section.dining div.pagination > button[class ~= "prev"] { width: 36px; height: 36px; background: url("../images/ico_prev_02.png") no-repeat center center; background-size: cover; }
+	section.dining div.pagination > button[class ~= "next"] { width: 36px; height: 36px; background: url("../images/ico_next_02.png") no-repeat center center; background-size: cover; }
+
+
+	/****************		dining end		**********************************************************************/
+
+
+	div.fixed { display: block; background: url("../images/img_index_facilities_05_D.jpg") no-repeat center; background-attachment: fixed; background-size: cover; }
+	div.fixed > span { display: block; width: 100%; height: 600px; text-indent: -999999999px;  }
+
+
+	/****************		img end			**********************************************************************/
+
+
+	section.event { position: relative; width: 100%; height: 100vh; }
+	section.event::before { content: ""; position: absolute; left: 0; top: 25%; display: block; width: 60%; height: 1px; background: rgba(199, 178, 153, 0.9); }
+	section.event::after { content: ""; position: absolute; right: 0; top: 81%; display: block; width: 60%; height: 1px; background: rgba(199, 178, 153, 0.9); }
+
+	section.event h2 { padding: 100px 0; }
+
+	section.event ul.oneday { float: left; margin-top: 20px; }
+	section.event ul > li { float: left; margin-right: 20px; }
+	section.event ul > li.before { width: 200px; }
+	section.event ul > li:last-child { margin-right: 0; }
+	section.event ul > li > a { position: relative; display: block; width: 100%; height: 100%; }
+
+	section.event ul > li > a > img { display: block; width: 100%; }
+	section.event ul > li > a > p.title { color: #754c24; }
+	section.event ul > li > a > p.desc { padding: 20px 0; font-size: 0.875em; color: #754c24; }
+	section.event ul.service > li.service { position: relative; right: 0; top: 180px; text-align: right; }
+
+	section.event ul.service { float: right; position: relative; right: 0; top: 20px; margin-bottom: 20px; }
+
+	section.event ul > li > a > div.info { display: none; }
+
+
+/* ---------------------------------------*/
+}
+/* ############ tablet(end) ############ */
+
+/*  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!					!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!		Helax		!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!					!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+	!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+
+
+/* ############ desktop(start) ############ */
+@media screen and (min-width: 1025px) {
+/* ---------------------------------------*/
+
+	section.intro { position: fixed; top: 0; left: 0; z-index: 10000; width: 100%; height: 100vh; opacity: 1; }
+	section.intro > video { width: 100%; height: 100vh; object-fit: cover; }
+	section.intro p { position: fixed; color: #fff; text-align: center; z-index: 10001; transform: translate(-50%, -50%); }
+	section.intro p.title { top: 50%; left: 50%; font-size: 5em; line-height: 1em; font-family: 'GowunBatang-Regular'; }
+	section.intro p.desc { top: 70%; left: 50%; font-size: 1.5em; }
+	section.intro p.scroll { position: fixed; bottom: 0%; left: 50%; width: 100px; height: 100px; border-radius: 10000px; border: 1px dashed #fff; transform: translate(-50%, 30%) rotate(0deg); animation-name: _scroll_ani; animation-duration: 5s; animation-timing-function: linear; animation-iteration-count: infinite;  }
+	@keyframes _scroll_ani {
+		0% {
+			 transform: translate(-50%, 30%) rotate(0deg);
+		}
+		100% {
+			 transform: translate(-50%, 30%) rotate(360deg);
+		}
+	}
+	section.intro p.scroll_txt { position: absolute; bottom: 10px; left: 50%; opacity: 0; transform: translateX(-50%); animation-name: _scroll_txt_ani; animation-duration: 2s; animation-timing-function: linear; animation-iteration-count: infinite; }
+	@keyframes _scroll_txt_ani {
+		0% {
+			 opacity: 0;
+		}
+		20% {
+			 opacity: 1;
+		}
+		80% {
+			 opacity: 1;
+		}
+		100% {
+			 opacity: 0;
+		}
+	}
+	section.intro p.scroll::before { content: ""; display: inline-block; position: absolute; left: 50%; top: 50%; width: 100px; height: 100px; border-radius: 10000px; border: 1px dashed #fff; transform: translate(-50%, -50%); animation-name: _before_ani; animation-duration: 2s; animation-iteration-count: infinite; }
+	@keyframes _before_ani {
+		0% {
+			width: 100px;
+			height: 100px;
+			opacity: 0;
+		}
+		50% {
+			width: 200px;
+			height: 200px;
+			opacity: 1;
+		}
+		100% {
+			width: 200px;
+			height: 200px;
+			opacity: 1;
+		}
+	}
+	section.intro p.scroll::after { content: ""; display: inline-block; position: absolute; left: 50%; top: 50%; width: 200px; height: 200px; border-radius: 10000px; border: 1px dashed #fff; transform: translate(-50%, -50%); animation-name: _after_ani; animation-duration: 2s; animation-iteration-count: infinite; }
+	@keyframes _after_ani {
+		0% {
+			width: 200px;
+			height: 200px;
+			opacity: 0;
+		}
+		10% {
+			width: 200px;
+			height: 200px;
+			opacity: 0;
+		}
+		100% {
+			width: 300px;
+			height: 300px;
+			opacity: 1;
+		}
+	}
+
+	
+
+
+	section.visual { position: relative; top: 0; left: 0; z-index: -10; background: url("../images/img_index_visual&about_bg_D.jpg") no-repeat center center; background-size: cover; }	
+
+	section.visual div.title { display: block; width: 100%; height: 100vh; }
+	section.visual div.title > p.title { position: absolute; left: 50%; top: 15%; color: #fff; font-size: 6em; transform: translate(-50%, -50%); }
+
+	/****************		visual end		**********************************************************************/
+
+	
+	section.about { padding: 15.625vw; }
+	section.about div.later { display: block; height: 1650px; }
+	section.about div.later > img { position: relative; left: 0; top: -92%; width: 100%; height: 100%; z-index: -1; }
+	section.about div.later > p.dear { margin-left: 100px; font-size: 1.25em; text-align: left; }
+	section.about div.later > p.brand { text-align: center; }
+	section.about div.later > p.brand_01 { margin-top: 50px; }
+	section.about div.later > p.brand_02 { margin-top: 30px; }
+	section.about div.later > p.helax { margin-right: 100px; margin-top: 200px; font-size: 1.25em; text-align: right; }
+	section.about div.later > a.helax_03 { position: absolute; left: 50%; transform: translate(-50%); }
+	
+	section.about div.later > div.desc { margin: 50px; }
+	section.about div.later > div.desc > a { overflow: hidden; float: left; margin-left: 100px; display: inline-block; width: 30%; border-radius: 10000px; }
+	section.about div.later > div.desc > a > img { display: inline-block; width: 100%; height: 100%; vertical-align: middle; transition: transform 0.6s }
+	section.about div.later > div.desc > a:hover > img { transform: scale(1.15); }
+	section.about div.later > div.desc > p { font-size: 1em; line-height: 1.5em; text-align: center;  }
+	section.about div.later > div.desc > p.desc_01 { padding-top: 100px; }
+	section.about div.later > div.desc > p.desc_02 { margin-top: 30px; }
+
+	section.about div.later > div.service > a { overflow: hidden; float: right; margin-right: 100px; display: inline-block; width: 30%; border-radius: 10000px; }
+	section.about div.later > div.service > a > img { display: inline-block; width: 100%; height: 100%; vertical-align: middle; transition: transform 0.6s }
+	section.about div.later > div.service > a:hover > img { transform: scale(1.15); }
+	section.about div.later > div.service > p { font-size: 1em; line-height: 1.5em; text-align: center; }
+	section.about div.later > div.service > p.service_01 { padding-top: 150px;  }
+	section.about div.later > div.service > p.service_02 { margin-top: 30px; }
+
+
+	/****************		about end		**********************************************************************/
+	
+
+	section.room { position: relative; width: 100%; height: 100vh; }
+	section.room > h2 { position: absolute; top: 50px; z-index: 10; }
+	
+	section.room div.page { position: absolute; left: 25vw; top: 115px; z-index: 10;} 
+
+	section.room div.page > button { display: block; width: 120px; height: 120px; border-radius: 1000px; font-family: "NotoSerif-Regular"; font-size: 1em; text-align: center; }
+
+	section.room div.page > button.stan { color: #fff; background: #6c1d23; }
+	section.room div.page > button.stan:hover { color: #6c1d23; background: #fff; font-family: 'NotoSerif-Bold';  }
+	section.room div.page > button.stan::before { content: "여유로운 공간과 예술적 인테리어가 어우러진 프리미엄 스탠다드 객실입니다."; display: block; position: absolute; left: -310px; top: 7px; width: 250px; height: 35px; padding: 35px 80px 35px 35px; z-index: -3; color: #6c1d23; border-radius: 10px; background: rgba(255, 255, 255, 0.3); font-size: 0.8em; text-align: center; vertical-align: middle; line-height: 1.5em; opacity: 0; transition: opacity 1s; }
+	section.room div.page > button.stan:hover::before { opacity: 1; }
+	
+
+	section.room div.page > button.twin { color: #fff; background: #a36209; }
+	section.room div.page > button.twin:hover { color: #a36209; background: #fff; font-family: 'NotoSerif-Bold';  }
+	section.room div.page > button.twin::before { content: "일반 객실보다 더욱 넓고 쾌적한 공간을 제공하는 트윈 객실입니다."; display: block; position: absolute; left: -310px; top: 127px; width: 250px; height: 35px; padding: 35px 80px 35px 35px; z-index: -3; color: #a36209; border-radius: 10px; background: rgba(255, 255, 255, 0.3); font-size: 0.8em; text-align: center; vertical-align: middle; line-height: 1.5em; opacity: 0; transition: opacity 1s; }
+	section.room div.page > button.twin:hover::before { opacity: 1; }
+
+	section.room div.page > button.delux { color: #fff; background: #1f372b; }
+	section.room div.page > button.delux:hover { color: #1f372b; background: #fff; font-family: 'NotoSerif-Bold';  }
+	section.room div.page > button.delux::before { content: "객실에서 바라보는 포레스트뷰는 최상의 휴식을 제공합니다."; display: block; position: absolute; left: -310px; top: 247px; width: 250px; height: 35px; padding: 35px 80px 35px 35px; z-index: -3; color: #1f372b; border-radius: 10px; background: rgba(255, 255, 255, 0.3); font-size: 0.8em; text-align: center; vertical-align: middle; line-height: 1.5em; opacity: 0; transition: opacity 1s; }
+	section.room div.page > button.delux:hover::before { opacity: 1; }
+
+	section.room div.page > button.suites { color: #fff; background: #4f524b; }
+	section.room div.page > button.suites:hover { color: #4f524b; background: #fff; font-family: 'NotoSerif-Bold';  }
+	section.room div.page > button.suites::before { content: "넓고 여유로운 공간에서 고품격 휴식을 만끽할 수 있는 고급형 객실입니다."; display: block; position: absolute; left: -310px; top: 367px; width: 250px; height: 35px; padding: 35px 80px 35px 35px; z-index: -3; color: #4f524b; border-radius: 10px; background: rgba(255, 255, 255, 0.3); font-size: 0.8em; text-align: center; vertical-align: middle; line-height: 1.5em; opacity: 0; transition: opacity 1s; }
+	section.room div.page > button.suites:hover::before { opacity: 1; }
+
+
+	section.room div.rooms_wrap { display: none; position: absolute; left: 0; top: 0; z-index: 1; width: 100%; height: 100%; }
+
+	/*section.room div.rooms_wrap[class ~= "active"] { display: block; }*/
+
+	/*section.room div.rooms_wrap:nth-of-type(1) { background: url("../images/img_room_bg_04.png") no-repeat center center; background-size: cover; }
+	section.room div.rooms_wrap:nth-of-type(2) { background: url("../images/img_room_bg_03.png") no-repeat center center; background-size: cover; }
+	section.room div.rooms_wrap:nth-of-type(3) { background: url("../images/img_room_bg_02.png") no-repeat center center; background-size: cover; }
+	section.room div.rooms_wrap:nth-of-type(4) { background: url("../images/img_room_bg_01.png") no-repeat center center; background-size: cover; }*/
+
+	section.room div.rooms_wrap > a { overflow: hidden; box-shadow: 0 0 5px rgba(0, 0, 0, 0.3); }
+
+	section.room div.rooms_wrap > a:nth-child(1) { display: block; position: absolute; bottom: 0; left: 0; z-index: 1; width: 26vw; height: 37vh; }
+	section.room div.rooms_wrap > a:nth-child(2) { display: block; position: absolute; top: 0; right: 20vw; z-index: 2; width: 31vw; height: 63vh; }
+	section.room div.rooms_wrap > a:nth-child(3) { display: block; position: absolute; bottom: 0; left: 35vw; z-index: 1; width: 26vw; height: 53vh; }
+	section.room div.rooms_wrap > a:nth-child(4) { display: block; position: absolute; bottom: 0; right: 0; z-index: 1; width: 31vw; height: 50vh; }
+
+	section.room div.rooms_wrap > a > img { display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1); transition: transform 0.4s; }
+	section.room div.rooms_wrap > a:hover > img { transform: scale(1.06); }
+	
+
+	/****************		room end		**********************************************************************/
+
+
+	section.facilities { overflow: hidden; position: relative; width: 100%; padding-bottom: 100px; }
+	section.facilities::after { content: ""; position: absolute; left: 0; bottom: 0; display: block; width: 100%; height: 50vh; z-index: -10; background: rgba(199, 178, 153, 0.3); }
+
+	section.facilities h2 { padding: 100px 0 50px 0; }
+	section.facilities h2::before { content: ""; position: absolute; right: 0; top: 170px; display: block; width: 75%; height: 1px; margin: 0 0 30px 0; background: rgba(199, 178, 153, 0.9); }
+	section.facilities div.view_mask { overflow: hidden; position: relative; left: calc(25vw - 10px); width: calc(75vw + 10px); }
+	section.facilities div.view_mask > ul { width: 133.33%; }
+	
+	section.facilities div.view_mask > ul > li { float: left; width: 25%; padding: 0 10px; }
+	
+	section.facilities div.view_mask > ul > li > a { overflow: hidden; display: block; position: relative; width: 100%;  border-radius: 10px; }
+	section.facilities div.view_mask > ul > li > a > img { display: block; width: 100%; height: auto; transform: scale(1); transition: transform 0.6s; }
+	section.facilities div.view_mask > ul > li:hover > a > img { transform: scale(1.06); }
+	section.facilities div.view_mask > ul > li > a > span { display: block; position: absolute; left: 50%; top: 50%; z-index: 10; color: #fff; font-size: 1.25em; text-align: center; white-space: nowrap; transform: translate(-50%, -50%); opacity: 0;  transition: opacity 1s; }
+	section.facilities div.view_mask > ul > li:hover > a > span { opacity: 1; }
+
+	
+	section.facilities div.view_mask > ul > li > a::before { content: "";  position: absolute; left: 0; top: 0; display: block; width: 100%; height: 100%; color: #fff; background: rgba(0, 0, 0, 0.5); z-index: 10; transform: translateY(-100%); transition: transform 0.3s; }
+	section.facilities div.view_mask > ul > li:hover > a::before { transform: translateY(0); }
+	section.facilities div.view_mask > ul > li > p { color: #754c24; text-align: center; }
+	section.facilities div.view_mask > ul > li > p.title { font-size: 1.25em; margin: 25px 0; }
+	section.facilities div.view_mask > ul > li > p.desc { line-height: 1.5em; padding: 0 9%; }
+
+	/*section.facilities div.view_mask > div.pagination > button { display: inline-block; position: absolute; width: 36px; height: 36px; text-align: center; }
+	section.facilities div.view_mask > div.pagination > button[class ~= "prev"] { left: -30px; top: 28%; background: url("../images/ico_prev_01.png") no-repeat center center; background-size: cover; }
+	section.facilities div.view_mask > div.pagination > button[class ~= "next"] { right: -30px; top: 28%; background: url("../images/ico_next_01.png") no-repeat center center; background-size: cover; }*/
+
+
+	/****************		facilities end		**********************************************************************/
+	
+	
+	section.dining { position: relative; width: 100%; height: 100vh; }
+	
+	section.dining h2 { padding: 100px 0 50px 0; }
+	section.dining h2::before { content: ""; position: absolute; right: 0; top: 170px; display: block; width: 75%; height: 1px; margin: 0 0 30px 0; background: rgba(199, 178, 153, 0.9); }
+	section.dining p.desc { margin-left: 470px; color: #754c24; }
+
+	section.dining div.view_mask { overflow-x: hidden; width: calc(100% - 946px); max-width: 1152px; margin: 20px auto;  }
+	section.dining div.view_mask > ul { width: 400%; }
+	section.dining div.view_mask > ul > li {  float: left; width: 25%; }
+	section.dining div.view_mask > ul > li > a { overflow: hidden; display: block; width: 100%; border-radius: 30px; }
+	section.dining div.view_mask > ul > li > a > img { display: block; width: 100%; transform: scale(1); transition: transform 0.6s; }
+	section.dining div.view_mask > ul > li:hover > a > img { transform: scale(1.03); }
+
+	section.dining div.pagination { display: block; position: relative; width: 100%; height: 36px; margin-top: 20px; text-align: center; }
+	section.dining div.pagination > button { display: inline-block; margin: 0 20px; vertical-align: middle; }
+	section.dining div.pagination > button[class ~= "prev"] { width: 36px; height: 36px; background: url("../images/ico_prev_02.png") no-repeat center center; background-size: cover; }
+	section.dining div.pagination > button[class ~= "next"] { width: 36px; height: 36px; background: url("../images/ico_next_02.png") no-repeat center center; background-size: cover; }
+
+
+	/****************		dining end		**********************************************************************/
+
+
+	div.fixed { display: block; background: url("../images/img_index_facilities_05_D.jpg") no-repeat center; background-attachment: fixed; background-size: cover; }
+	div.fixed > span { display: block; width: 100%; height: 600px; text-indent: -999999999px;  }
+
+
+	/****************		img end			**********************************************************************/
+
+
+	section.event { position: relative; width: 100%; }
+	section.event::after { content: ""; position: absolute; right: 0; bottom: 120px; display: block; width: 75%; height: 1px; margin: 0 0 30px 0; background: rgba(199, 178, 153, 0.9); }
+
+	section.event h2 { padding: 100px 0 50px 0; }
+	section.event h2::before { content: ""; position: absolute; left: 0; top: 170px; display: block; width: 75%; height: 1px; margin: 0 0 30px 0; background: rgba(199, 178, 153, 0.9); }
+
+	section.event ul.oneday { float: left; }
+	section.event ul > li { overflow: hidden; float: left; margin-right: 20px; }
+	section.event ul > li:last-child { margin-right: 0; }
+	section.event ul > li > a { position: relative; display: block; width: 100%; height: 100%; }
+	section.event ul > li.before > a::before { content: "";  position: absolute; left: 0; top: 0; display: block; width: 100%; height: 100%; z-index: 1; color: #fff; background: rgba(255, 255, 255, 0.5); transform: translateY(-200%); transition: transform 0.3s;  }
+	section.event ul > li.before > a:hover::before { transform: translateY(0); }
+
+	section.event ul > li > a > img { display: block; width: 100%; }
+	section.event ul > li > a > p.title { font-size: 1.25em; color: #754c24; }
+	section.event ul > li > a > p.desc { padding: 20px 0; color: #754c24; }
+	section.event ul.service > li.service { position: relative; right: 0; top: 270px; text-align: right; }
+
+
+
+	section.event ul.service { float: right; position: relative; right: 0; top: -180px; }
+
+	section.event ul > li > a > div.info { position: absolute; left: 0; bottom: 0; width: 100%; z-index: 3; text-align: center; background: rgba(199, 178, 153, 0.9);  opacity: 0; transition: top 0.5s, opacity 1s; }
+	section.event ul > li > a:hover > div.info { bottom: 0; opacity: 1;}
+	section.event ul > li > a > div.info > p { margin: 10px 0; color: #fff; }
+
+/* ---------------------------------------*/ 
+}
+/* ############ desktop(end) ############ */
